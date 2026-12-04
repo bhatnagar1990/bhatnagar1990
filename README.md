@@ -1,7 +1,7 @@
 # Hi, I'm Ashish Kumar Bhatnagar 👋
 
-**Senior Data Engineer · GenAI & Data Platforms** at American Express.
-I build data platforms and production GenAI / Agentic AI systems: multi-agent orchestration, RAG, Text-to-SQL, evaluation and guardrails.
+**Senior AI Engineer · Agentic AI & GenAI** at American Express.
+13+ years in software engineering: large-scale data platforms, and now production Generative AI and Agentic AI systems: multi-agent orchestration, RAG, Text-to-SQL, evaluation and guardrails.
 
 ## 🚀 Featured project
 
@@ -16,10 +16,12 @@ A LangGraph multi-agent system that answers business questions over a SQL wareho
 
 ## 🛠️ Tech I work with
 
-**AI / GenAI:** LangGraph · RAG · Agentic workflows · MCP · OpenAI & Anthropic APIs · LLM evaluation  
-**Data:** Python · SQL · Data platforms & pipelines  
-**Engineering:** FastAPI · Docker · GitHub Actions · Pydantic · pytest
+**AI / GenAI:** LangGraph · LangChain · RAG · Agentic workflows · MCP · OpenAI & Anthropic APIs · LLM evaluation  
+**Data:** Apache Spark · Scala · Python · SQL · Hadoop · Airflow  
+**Cloud & Engineering:** AWS · Azure · FastAPI · Docker · GitHub Actions · Pydantic · pytest
 
 ## 🤝 Open to
 
-Senior AI Engineer, Forward Deployed Engineer and Senior Data Engineer roles (India, Europe, UAE, Singapore, and remote).
+Senior AI Engineer, GenAI Lead, AI Architect and Forward Deployed Engineer roles (India, Europe, UAE, Singapore, and remote).
+
+🔗 [LinkedIn](https://www.linkedin.com/in/ashishkumarbhatnagar/)
